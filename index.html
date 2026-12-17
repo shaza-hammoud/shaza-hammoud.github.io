@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shaza Hammoud — Software Engineer and System Analyst. Geometric engineering portfolio featuring PHP/Laravel architecture, SRS & UML system modeling, SQL relational database design, QA verification, Linux tooling, and C++/Java OOP." />
+  <title>Shaza Hammoud — Software Engineer &amp; System Analyst</title>
+  <meta property="og:title" content="Shaza Hammoud — Software Engineer &amp; System Analyst" />
+  <meta property="og:description" content="Geometric engineering portfolio featuring PHP/Laravel architecture, SRS &amp; UML system modeling, SQL relational database design, QA verification, Linux tooling, and C++/Java OOP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shaza-hammoud.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%23070a12'/%3E%3Cpolygon points='18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5' fill='rgba(56,189,248,0.12)' stroke='%2338bdf8' stroke-width='2'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%2338bdf8'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="top" aria-hidden="true"></div>
+  <!-- Interactive Geometric Mesh Background -->
+  <canvas id="blueprint-canvas" aria-hidden="true"></canvas>
+  <div class="blueprint-grid-overlay" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Precision Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Shaza Hammoud Home">
+        <span class="brand-hex" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" stroke="currentColor" stroke-width="1.6" fill="rgba(56,189,248,0.08)" />
+            <polygon points="18,8 26.5,13 26.5,23 18,28 9.5,23 9.5,13" stroke="currentColor" stroke-width="1" stroke-opacity="0.45" fill="none" />
+            <circle cx="18" cy="18" r="2.6" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-meta">
+          <span class="brand-name">SHAZA HAMMOUD</span>
+          <span class="brand-tag">SYS.ENG // ARCH</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#architecture" class="nav-link"><span class="nav-idx">01</span>Architecture</a>
+        <a href="#systems" class="nav-link"><span class="nav-idx">02</span>Systems</a>
+        <a href="#capabilities" class="nav-link"><span class="nav-idx">03</span>Matrix</a>
+        <a href="#background" class="nav-link"><span class="nav-idx">04</span>Profile</a>
+        <a href="#contact" class="nav-link"><span class="nav-idx">05</span>Channel</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-open-btn" aria-label="Open command palette" title="Quick Command Palette (Ctrl+K)">
+          <span class="cmd-icon">⌘</span>
+          <span class="cmd-label">Menu</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Switch Obsidian / Blueprint Light">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="telemetry-bar">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono-micro">PHNOM PENH · ON-SITE / HYBRID / REMOTE</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-name">Shaza Hammoud</span>
+            <span class="hero-role-gradient">Software Engineering &amp; System Architecture.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I design structured software systems from specification to verification—connecting business workflows,
+            formal SRS/UML models, normalized SQL schemas, PHP/Laravel application logic, and methodical QA validation.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#systems" class="btn btn-primary">
+              <span>Explore Systems</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-console-btn">
+              <span class="mono-prompt">&gt;_</span>
+              <span>Interactive Console</span>
+            </button>
+            <a href="#contact" class="btn btn-ghost">Direct Channel</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Engineering Disciplines">
+            <div class="metric-cell">
+              <span class="metric-code">SYS.01</span>
+              <span class="metric-title">SRS &amp; UML</span>
+              <span class="metric-sub">Requirements &amp; Flows</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-code">DAT.02</span>
+              <span class="metric-title">SQL &amp; 3NF</span>
+              <span class="metric-sub">Relational Integrity</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-code">APP.03</span>
+              <span class="metric-title">PHP / Laravel</span>
+              <span class="metric-sub">Clean MVC Logic</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-code">VER.04</span>
+              <span class="metric-title">QA &amp; Linux</span>
+              <span class="metric-sub">Defects &amp; Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE GEOMETRIC ARCHITECTURE PANEL -->
+        <aside class="arch-panel spotlight-card reveal" aria-label="Interactive System Blueprint">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="arch-panel-header">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="arch-panel-title">shaza.arch // live_inspector</span>
+            <div class="arch-tabs" role="tablist" aria-label="Inspector Mode">
+              <button type="button" class="arch-tab active" role="tab" aria-selected="true" data-panel="topology">Topology</button>
+              <button type="button" class="arch-tab" role="tab" aria-selected="false" data-panel="console">Console</button>
+              <button type="button" class="arch-tab" role="tab" aria-selected="false" data-panel="spec">Spec</button>
+            </div>
+          </div>
+
+          <!-- TAB 1: Interactive SVG System Topology -->
+          <div class="arch-view active" id="panel-topology" role="tabpanel">
+            <div class="topology-stage">
+              <svg class="topology-svg" viewBox="0 0 420 270" role="img" aria-label="Interactive Software Engineering Lifecycle Diagram">
+                <defs>
+                  <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85" />
+                    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.85" />
+                  </linearGradient>
+                  <filter id="nodeGlow" x="-30%" y="-30%" width="160%" height="160%">
+                    <feGaussianBlur stdDeviation="3.5" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <!-- Subtle geometric blueprint rings -->
+                <circle cx="210" cy="135" r="96" class="topo-ring" />
+                <polygon points="210,22 315,78 315,192 210,248 105,192 105,78" class="topo-hex" />
+
+                <!-- Connecting signal paths -->
+                <path id="edge-1" d="M 105 78 L 210 135" class="topo-edge active-edge" />
+                <path id="edge-2" d="M 315 78 L 210 135" class="topo-edge" />
+                <path id="edge-3" d="M 105 192 L 210 135" class="topo-edge" />
+                <path id="edge-4" d="M 315 192 L 210 135" class="topo-edge" />
+                <path d="M 105 78 L 315 78" class="topo-edge-subtle" />
+                <path d="M 105 192 L 315 192" class="topo-edge-subtle" />
+
+                <!-- Animated data pulse dot -->
+                <circle r="3.2" fill="#38bdf8" filter="url(#nodeGlow)">
+                  <animateMotion dur="3.4s" repeatCount="indefinite" path="M 105 78 L 210 135 L 315 78 L 210 135 L 315 192 L 210 135 L 105 192 L 210 135 Z" />
+                </circle>
+
+                <!-- Center Core Node -->
+                <g class="topo-node core-node" data-layer="core" tabindex="0" role="button" aria-label="Inspect Engineering Core">
+                  <polygon points="210,104 238,120 238,150 210,166 182,150 182,120" class="node-shape core-shape" />
+                  <text x="210" y="132" class="node-code">CORE</text>
+                  <text x="210" y="146" class="node-label">SDLC</text>
+                </g>
+
+                <!-- Node 1: Requirements & UML -->
+                <g class="topo-node active" data-layer="analysis" tabindex="0" role="button" aria-label="Inspect Requirements and UML layer">
+                  <rect x="44" y="54" width="122" height="48" rx="8" class="node-shape" />
+                  <text x="105" y="74" class="node-code">01 // ANALYSIS</text>
+                  <text x="105" y="90" class="node-label">SRS · UML · DFD</text>
+                </g>
+
+                <!-- Node 2: Application Logic -->
+                <g class="topo-node" data-layer="backend" tabindex="0" role="button" aria-label="Inspect Application Logic layer">
+                  <rect x="254" y="54" width="122" height="48" rx="8" class="node-shape" />
+                  <text x="315" y="74" class="node-code">02 // LOGIC</text>
+                  <text x="315" y="90" class="node-label">PHP · Laravel · MVC</text>
+                </g>
+
+                <!-- Node 3: Data Architecture -->
+                <g class="topo-node" data-layer="database" tabindex="0" role="button" aria-label="Inspect Data Architecture layer">
+                  <rect x="44" y="168" width="122" height="48" rx="8" class="node-shape" />
+                  <text x="105" y="188" class="node-code">03 // DATA</text>
+                  <text x="105" y="204" class="node-label">SQL · ERD · 3NF</text>
+                </g>
+
+                <!-- Node 4: Verification & QA -->
+                <g class="topo-node" data-layer="qa" tabindex="0" role="button" aria-label="Inspect Verification and QA layer">
+                  <rect x="254" y="168" width="122" height="48" rx="8" class="node-shape" />
+                  <text x="315" y="188" class="node-code">04 // VERIFY</text>
+                  <text x="315" y="204" class="node-label">QA · Unit · Linux</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="topology-inspector" id="topology-inspector">
+              <div class="inspector-head">
+                <span class="inspector-badge" id="topo-badge">01 // ANALYSIS</span>
+                <span class="inspector-hint">Click any node to inspect layer</span>
+              </div>
+              <p class="inspector-text" id="topo-desc">
+                Translates business objectives into formal IEEE-830 SRS specifications, unambiguous business rules,
+                UML behavioral &amp; structural diagrams, and traceable process flows.
+              </p>
+            </div>
+          </div>
+
+          <!-- TAB 2: Interactive Engineering Console -->
+          <div class="arch-view" id="panel-console" role="tabpanel">
+            <div class="console-output" id="console-output" aria-live="polite">
+              <div class="console-line muted">// Interactive Profile Shell — click a command chip or type below</div>
+              <div class="console-line"><span class="prompt">shaza@arch:~$</span> whoami</div>
+              <div class="console-line accent">Shaza Hammoud — Software Engineer &amp; System Analyst (Phnom Penh)</div>
+            </div>
+            <div class="console-chips" aria-label="Quick commands">
+              <button type="button" class="cmd-chip" data-cmd="whoami">whoami</button>
+              <button type="button" class="cmd-chip" data-cmd="stack">stack</button>
+              <button type="button" class="cmd-chip" data-cmd="systems">systems</button>
+              <button type="button" class="cmd-chip" data-cmd="contact">contact</button>
+              <button type="button" class="cmd-chip" data-cmd="theme">theme</button>
+              <button type="button" class="cmd-chip" data-cmd="clear">clear</button>
+            </div>
+            <form class="console-input-row" id="console-form" autocomplete="off">
+              <span class="prompt">shaza@arch:~$</span>
+              <input type="text" id="console-input" placeholder="Type 'help', 'stack', 'systems'..." aria-label="Console command input" />
+            </form>
+          </div>
+
+          <!-- TAB 3: Clean Architecture Specification -->
+          <div class="arch-view" id="panel-spec" role="tabpanel">
+            <pre class="spec-code"><code><span class="c-punc">{</span>
+  <span class="c-key">"engineer"</span><span class="c-punc">:</span> <span class="c-str">"Shaza Hammoud"</span><span class="c-punc">,</span>
+  <span class="c-key">"discipline"</span><span class="c-punc">:</span> <span class="c-str">"Software Engineering &amp; System Analysis"</span><span class="c-punc">,</span>
+  <span class="c-key">"location"</span><span class="c-punc">:</span> <span class="c-str">"Phnom Penh, Cambodia"</span><span class="c-punc">,</span>
+  <span class="c-key">"engagement"</span><span class="c-punc">:</span> <span class="c-punc">[</span><span class="c-str">"On-Site"</span><span class="c-punc">,</span> <span class="c-str">"Hybrid"</span><span class="c-punc">,</span> <span class="c-str">"Remote"</span><span class="c-punc">],</span>
+  <span class="c-key">"core_pillars"</span><span class="c-punc">:</span> <span class="c-punc">[</span>
+    <span class="c-str">"Requirements &amp; UML Architecture"</span><span class="c-punc">,</span>
+    <span class="c-str">"Relational Database Modeling (3NF)"</span><span class="c-punc">,</span>
+    <span class="c-str">"PHP / Laravel MVC Systems"</span><span class="c-punc">,</span>
+    <span class="c-str">"Functional QA &amp; Automated Verification"</span>
+  <span class="c-punc">],</span>
+  <span class="c-key">"languages"</span><span class="c-punc">:</span> <span class="c-punc">{</span>
+    <span class="c-key">"arabic"</span><span class="c-punc">:</span> <span class="c-str">"Native"</span><span class="c-punc">,</span>
+    <span class="c-key">"english"</span><span class="c-punc">:</span> <span class="c-str">"Full Professional Proficiency"</span>
+  <span class="c-punc">}</span>
+<span class="c-punc">}</span></code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 // ARCHITECTURAL PILLARS (GEOMETRIC BENTO) -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-coord">01 // ENGINEERING PHILOSOPHY</div>
+          <h2>Structured Precision Across Every System Layer</h2>
+          <p class="section-lead">
+            Software becomes reliable when analysis, data modeling, implementation, and verification are treated as one cohesive blueprint.
+          </p>
+        </div>
+
+        <div class="bento-pillars">
+          <article class="pillar-card pillar-wide spotlight-card reveal">
+            <div class="pillar-index">LAYER_01</div>
+            <h3>Requirements &amp; System Architecture</h3>
+            <p>
+              Converting operational goals into crisp Software Requirements Specifications (SRS),
+              unambiguous business rules, UML diagrams (Use Case, Class, Sequence, Activity, State), and Data-Flow models
+              that eliminate ambiguity before a single line of code is written.
+            </p>
+            <div class="pillar-diagram-strip" aria-hidden="true">
+              <span>Stakeholder Needs</span>
+              <span class="strip-arrow">→</span>
+              <span>SRS &amp; Business Rules</span>
+              <span class="strip-arrow">→</span>
+              <span>UML / DFD Blueprint</span>
+            </div>
+          </article>
+
+          <article class="pillar-card spotlight-card reveal">
+            <div class="pillar-index">LAYER_02</div>
+            <h3>Relational Data Modeling</h3>
+            <p>
+              Designing normalized 3NF schemas in SQL Server, MySQL, and SQLite with strict referential integrity,
+              composite constraints, and analytical reporting queries.
+            </p>
+          </article>
+
+          <article class="pillar-card spotlight-card reveal">
+            <div class="pillar-index">LAYER_03</div>
+            <h3>Application Engineering</h3>
+            <p>
+              Building clean MVC workflows in PHP/Laravel alongside object-oriented foundations in C++, Java, and Python
+              with decoupled domain services and predictable state transitions.
+            </p>
+          </article>
+
+          <article class="pillar-card pillar-wide spotlight-card reveal">
+            <div class="pillar-index">LAYER_04</div>
+            <h3>Verification &amp; Quality Assurance</h3>
+            <p>
+              Validating system behavior against specifications using structured Test Plans, boundary-value test suites,
+              Requirements Traceability Matrices (RTM), reproducible defect reports, and automated Python checks inside Agile/Scrum cycles.
+            </p>
+            <div class="pillar-diagram-strip" aria-hidden="true">
+              <span>Traceability Matrix</span>
+              <span class="strip-arrow">→</span>
+              <span>Boundary &amp; Functional Checks</span>
+              <span class="strip-arrow">→</span>
+              <span>Verified Release</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // SYSTEMS & REPOSITORIES -->
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <div class="section-coord">02 // ENGINEERED SYSTEMS</div>
+            <h2>Selected Systems &amp; Technical Blueprints</h2>
+            <p class="section-lead">
+              Click <strong>Inspect Blueprint</strong> on any system to examine its internal architecture diagram and engineering decisions.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter systems by discipline">
+            <button type="button" class="filter-btn active" data-filter="all">All <span class="filter-count">6</span></button>
+            <button type="button" class="filter-btn" data-filter="web">Web / MVC <span class="filter-count">1</span></button>
+            <button type="button" class="filter-btn" data-filter="analysis">Analysis &amp; SQL <span class="filter-count">2</span></button>
+            <button type="button" class="filter-btn" data-filter="qa">QA &amp; Linux <span class="filter-count">2</span></button>
+            <button type="button" class="filter-btn" data-filter="oop">C++ &amp; Java <span class="filter-count">1</span></button>
+          </div>
+        </div>
+
+        <div class="systems-bento" id="projects-grid">
+          <!-- System 01 (Featured Span) -->
+          <article class="project-card featured-card spotlight-card reveal" data-category="web" data-project-id="land-trip">
+            <div class="card-top-meta">
+              <span class="sys-id">SYS-01 // MVC BACKEND</span>
+              <span class="sys-domain">PHP 8 · Laravel · MySQL</span>
+            </div>
+            <h3>Land Trip Booking System</h3>
+            <p class="project-desc">
+              End-to-end reservation architecture orchestrating customers, scheduled trips, live seat-capacity enforcement,
+              cancellations, passenger attendance verification, and post-trip evaluations.
+            </p>
+            <div class="mini-arch-line" aria-hidden="true">
+              <span>HTTP Request</span><span>→</span><span>Thin Controller</span><span>→</span><span>BookingService</span><span>→</span><span>MySQL Schema</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">PHP 8</span>
+              <span class="tag">Laravel</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Service Layer</span>
+              <span class="tag">Business Rules</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary-outline inspect-btn" data-inspect="land-trip">
+                Inspect Blueprint
+              </button>
+              <a href="#" class="btn btn-sm btn-ghost-link" data-repo="land-trip-booking-laravel" target="_blank" rel="noopener noreferrer">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- System 02 -->
+          <article class="project-card spotlight-card reveal" data-category="analysis" data-project-id="library-srs">
+            <div class="card-top-meta">
+              <span class="sys-id">SYS-02 // FORMAL SPEC</span>
+              <span class="sys-domain">SRS · UML · DFD</span>
+            </div>
+            <h3>Library System Analysis</h3>
+            <p class="project-desc">
+              IEEE-830 Software Requirements Specification and full UML/DFD visual architecture covering cataloging,
+              borrowing eligibility, reservation queues, returns, and overdue fine rules.
+            </p>
+            <div class="tag-row">
+              <span class="tag">IEEE-830 SRS</span>
+              <span class="tag">UML (5 Diagrams)</span>
+              <span class="tag">DFD L0/L1</span>
+              <span class="tag">User Stories</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary-outline inspect-btn" data-inspect="library-srs">
+                Inspect Blueprint
+              </button>
+              <a href="#" class="btn btn-sm btn-ghost-link" data-repo="library-system-srs-uml" target="_blank" rel="noopener noreferrer">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- System 03 -->
+          <article class="project-card spotlight-card reveal" data-category="analysis" data-project-id="hospital-db">
+            <div class="card-top-meta">
+              <span class="sys-id">SYS-03 // DATA CORE</span>
+              <span class="sys-domain">SQL Server · MySQL · SQLite</span>
+            </div>
+            <h3>Hospital Database Architecture</h3>
+            <p class="project-desc">
+              Normalized 10-table 3NF relational schema spanning departments, physicians, patients, rooms, admissions,
+              prescriptions, and billing—paired with 12 analytical reporting queries and automated FK validation.
+            </p>
+            <div class="tag-row">
+              <span class="tag">SQL Server</span>
+              <span class="tag">MySQL 8</span>
+              <span class="tag">3NF / ERD</span>
+              <span class="tag">12 Queries</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary-outline inspect-btn" data-inspect="hospital-db">
+                Inspect Blueprint
+              </button>
+              <a href="#" class="btn btn-sm btn-ghost-link" data-repo="hospital-db-architecture-sql" target="_blank" rel="noopener noreferrer">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- System 04 -->
+          <article class="project-card spotlight-card reveal" data-category="qa" data-project-id="qa-suite">
+            <div class="card-top-meta">
+              <span class="sys-id">SYS-04 // VERIFICATION</span>
+              <span class="sys-domain">QA Engineering · Python</span>
+            </div>
+            <h3>QA Functional Testing Suite</h3>
+            <p class="project-desc">
+              Comprehensive quality verification package combining a structured Test Plan, 25 boundary &amp; functional test cases,
+              reproducible defect reports, Requirements Traceability Matrix, and automated Python <code>unittest</code> checks.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Test Plan</span>
+              <span class="tag">25 Test Cases</span>
+              <span class="tag">RTM</span>
+              <span class="tag">Python unittest</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary-outline inspect-btn" data-inspect="qa-suite">
+                Inspect Blueprint
+              </button>
+              <a href="#" class="btn btn-sm btn-ghost-link" data-repo="qa-functional-testing-suite" target="_blank" rel="noopener noreferrer">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- System 05 -->
+          <article class="project-card spotlight-card reveal" data-category="qa" data-project-id="linux-transfer">
+            <div class="card-top-meta">
+              <span class="sys-id">SYS-05 // LINUX OPS</span>
+              <span class="sys-domain">Linux · Python · SHA-256</span>
+            </div>
+            <h3>Linux Data Transfer Service</h3>
+            <p class="project-desc">
+              Integrity-verified scheduled file-transfer service using atomic <code>.tmp</code> staging, SHA-256 checksum comparison,
+              <code>--dry-run</code> simulation, JSON audit manifests, and <code>systemd</code> timers.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Linux</span>
+              <span class="tag">Python</span>
+              <span class="tag">SHA-256</span>
+              <span class="tag">systemd</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary-outline inspect-btn" data-inspect="linux-transfer">
+                Inspect Blueprint
+              </button>
+              <a href="#" class="btn btn-sm btn-ghost-link" data-repo="linux-data-transfer-service" target="_blank" rel="noopener noreferrer">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- System 06 -->
+          <article class="project-card featured-card spotlight-card reveal" data-category="oop" data-project-id="cs-oop">
+            <div class="card-top-meta">
+              <span class="sys-id">SYS-06 // CS FOUNDATIONS</span>
+              <span class="sys-domain">C++17 · Java · Algorithms</span>
+            </div>
+            <h3>CS OOP &amp; Algorithms Toolkit</h3>
+            <p class="project-desc">
+              Structured implementations of object-oriented encapsulation, state machines, Merge Sort, Binary Search,
+              Stack/Queue data structures in C++17, and modular Task Manager &amp; ISBN Catalog services in Java.
+            </p>
+            <div class="mini-arch-line" aria-hidden="true">
+              <span>C++17 STL</span><span>·</span><span>O(n log n) Merge Sort</span><span>·</span><span>O(log n) Binary Search</span><span>·</span><span>Java OOP</span>
+            </div>
+            <div class="tag-row">
+              <span class="tag">C++17</span>
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Data Structures</span>
+              <span class="tag">Algorithms</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary-outline inspect-btn" data-inspect="cs-oop">
+                Inspect Blueprint
+              </button>
+              <a href="#" class="btn btn-sm btn-ghost-link" data-repo="cs-oop-algorithms-cpp-java" target="_blank" rel="noopener noreferrer">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 // TECHNICAL CAPABILITY MATRIX -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-coord">03 // TECHNICAL MATRIX</div>
+          <h2>Stack, Modeling &amp; Delivery Capabilities</h2>
+        </div>
+
+        <div class="matrix-grid">
+          <div class="matrix-cell spotlight-card reveal">
+            <div class="matrix-head">
+              <span class="matrix-num">M.01</span>
+              <h3>Systems Analysis &amp; Modeling</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Requirements Gathering &amp; Validation</li>
+              <li>SRS Specifications</li>
+              <li>Business Rules &amp; Process Flows</li>
+              <li>UML (Use Case, Class, Sequence, Activity)</li>
+              <li>Data-Flow Diagrams (DFD)</li>
+            </ul>
+          </div>
+
+          <div class="matrix-cell spotlight-card reveal">
+            <div class="matrix-head">
+              <span class="matrix-num">M.02</span>
+              <h3>Software &amp; Web Engineering</h3>
+            </div>
+            <ul class="chip-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>MVC Architecture</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>C / C++ / Java</li>
+            </ul>
+          </div>
+
+          <div class="matrix-cell spotlight-card reveal">
+            <div class="matrix-head">
+              <span class="matrix-num">M.03</span>
+              <h3>Relational Databases</h3>
+            </div>
+            <ul class="chip-list">
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>SQL Server</li>
+              <li>SQLite</li>
+              <li>Relational Schema Design (3NF)</li>
+              <li>Entity Relationship Diagrams (ERD)</li>
+            </ul>
+          </div>
+
+          <div class="matrix-cell spotlight-card reveal">
+            <div class="matrix-head">
+              <span class="matrix-num">M.04</span>
+              <h3>QA, Tooling &amp; Methodologies</h3>
+            </div>
+            <ul class="chip-list">
+              <li>Functional Test Scenarios</li>
+              <li>Defect Analysis &amp; Reporting</li>
+              <li>Unit &amp; Integration Testing Concepts</li>
+              <li>Git &amp; GitHub</li>
+              <li>Linux Environment</li>
+              <li>VS Code &amp; XAMPP</li>
+              <li>Agile / Scrum &amp; SDLC</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // ENGINEERING PROFILE -->
+    <section class="section" id="background">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-coord">04 // ENGINEERING PROFILE</div>
+          <h2>Experience, Academic Foundation &amp; Leadership</h2>
+        </div>
+
+        <div class="profile-grid">
+          <!-- Professional Role (Primary Wide Column) -->
+          <article class="profile-card profile-primary spotlight-card reveal">
+            <div class="profile-tag">INDUSTRY PRACTICE</div>
+            <h3>Software Engineer &amp; System Analyst</h3>
+            <p class="profile-org">GlobeTechnologyProviders</p>
+            <ul class="profile-bullets">
+              <li>Gathered, analyzed, documented, and validated functional requirements, business rules, and application workflows to guide software design.</li>
+              <li>Authored and reviewed functional specifications (SRS), technical design models (UML, use cases, process flows), and SQL relational database structures to keep business logic and system architecture aligned.</li>
+              <li>Executed functional quality assurance checks and test scenarios, comparing expected versus actual application behavior to surface defects, gaps, and workflow inconsistencies.</li>
+              <li>Collaborated across engineering teams inside Agile/Scrum sprints, participating in daily stand-ups, sprint reviews, and retrospectives.</li>
+            </ul>
+          </article>
+
+          <!-- Academic & Leadership Stack -->
+          <div class="profile-side-stack">
+            <article class="profile-card spotlight-card reveal">
+              <div class="profile-tag">ACADEMIC FOUNDATION</div>
+              <h3>Bachelor's Degree in Software Engineering &amp; Information Systems</h3>
+              <p class="profile-org">Syrian Private University</p>
+              <p class="profile-note">
+                Core specialization in software engineering methodologies, relational database architecture,
+                object-oriented programming (C, C++, Java), web technologies, and structured systems analysis.
+              </p>
+            </article>
+
+            <article class="profile-card spotlight-card reveal">
+              <div class="profile-tag">ORGANIZATIONAL LEADERSHIP</div>
+              <h3>Student Governance &amp; Voluntary Initiatives</h3>
+              <p class="profile-org">National Union of Syrian Students · Student Services Voluntary Office</p>
+              <p class="profile-note">
+                Served as Administrative Board Member and Founding Member—coordinating structured student services,
+                organizational workflows, and collaborative peer initiatives.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // DIRECT CHANNEL -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-shell spotlight-card reveal">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="contact-intro">
+            <div class="section-coord">05 // DIRECT CHANNEL</div>
+            <h2>Initiate a Technical Conversation</h2>
+            <p class="section-lead">
+              Based in Phnom Penh, Cambodia — available for full-time on-site, hybrid, and international remote
+              opportunities across Software Engineering, System Analysis, QA Verification, and Application Support.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="channel-card">
+              <div class="channel-head">
+                <span class="channel-label">ELECTRONIC MAIL</span>
+                <button type="button" class="copy-btn" id="contact-email-copy" data-copy="" aria-label="Copy email address">Copy</button>
+              </div>
+              <a href="#contact" id="contact-email-link" class="channel-value">Direct Email</a>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-head">
+                <span class="channel-label">LOCATION &amp; AVAILABILITY</span>
+              </div>
+              <span class="channel-value">Phnom Penh, Cambodia · On-Site / Hybrid / Remote</span>
+            </div>
+
+            <a href="#" class="channel-card channel-link-card" id="github-profile-link" target="_blank" rel="noopener noreferrer">
+              <div class="channel-head">
+                <span class="channel-label">GITHUB ARCHITECTURE</span>
+                <span class="channel-ext">↗</span>
+              </div>
+              <span class="channel-value" id="github-handle-label">Connecting GitHub Handle</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono-micro">&copy; <span id="current-year">2026</span> SHAZA HAMMOUD // ENGINEERED WITH SEMANTIC HTML5, CSS3 &amp; VANILLA JS</p>
+      <a href="#top" class="back-to-top">RETURN TO ORIGIN ↑</a>
+    </div>
+  </footer>
+
+  <!-- BLUEPRINT ARCHITECTURE INSPECTOR MODAL -->
+  <div class="modal-backdrop" id="blueprint-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-window">
+      <span class="corner tl" aria-hidden="true"></span>
+      <span class="corner tr" aria-hidden="true"></span>
+      <span class="corner bl" aria-hidden="true"></span>
+      <span class="corner br" aria-hidden="true"></span>
+
+      <div class="modal-header">
+        <div>
+          <span class="modal-code" id="modal-code">SYS-01 // ARCHITECTURE BLUEPRINT</span>
+          <h3 id="modal-title">System Title</h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close blueprint">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="blueprint-box">
+          <div class="blueprint-box-label">SYSTEM TOPOLOGY DIAGRAM</div>
+          <pre class="blueprint-ascii" id="modal-diagram"></pre>
+        </div>
+
+        <div class="blueprint-details-grid">
+          <div>
+            <div class="blueprint-box-label">KEY ARCHITECTURAL DECISIONS</div>
+            <ul class="blueprint-list" id="modal-decisions"></ul>
+          </div>
+          <div>
+            <div class="blueprint-box-label">VERIFIED COMPONENTS &amp; STACK</div>
+            <div class="tag-row" id="modal-tags"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span class="mono-micro" id="modal-repo-name">repository</span>
+        <a href="#" class="btn btn-primary btn-sm" id="modal-repo-link" target="_blank" rel="noopener noreferrer">
+          Open Repository on GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMAND PALETTE (Ctrl+K) -->
+  <div class="cmd-backdrop" id="cmd-palette" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Command Palette">
+    <div class="cmd-window">
+      <div class="cmd-search-row">
+        <span class="mono-prompt">&gt;</span>
+        <input type="text" id="cmd-search" placeholder="Jump to section, inspect system blueprint, toggle theme..." aria-label="Search commands" autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Live Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
